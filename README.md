@@ -10,7 +10,7 @@ ranked 1st of 53. Applying for a Master's in cyber security.
 
 | Project | What it is |
 | --- | --- |
-| [luminol](https://github.com/Eya-BenHassine/luminol) | A SIEM in Rust. Reads network captures offline, maps what it finds to MITRE ATT&CK, and keeps its evidence in a signed, hash-chained store. In progress. |
+| [luminol](https://github.com/Eya-BenHassine/luminol) | A SIEM pipeline in Rust. Today it reads captures offline, runs three detection rules, reports the post-quantum readiness of each TLS server, and keeps events in a hash-chained store checked against an off-host checkpoint. Signing the store and an MCP server hardened against log poisoning come next. |
 | [hybridsig](https://github.com/Eya-BenHassine/hybridsig) | Hybrid signatures in TypeScript: ECDSA secp256k1 and ML-DSA-65 (FIPS 204). A signature only counts if both parts are valid. In progress. |
 | Sealbreak | A party game about what happens to signatures when quantum computers arrive. The classic seal is real ECDSA on a toy curve a phone can break; the double seal adds ML-DSA-65 and holds. 358 tests. Repository opening soon. |
 | [Cyberg MCP server](https://github.com/ndi-2026-khaliha-ala-claude/ndi-2026/tree/d684b2dffbe4fc7588aef5efff7b1f9dd0044c9f/backend/app) | Nuit de l'Info 2026, team of 10+. I built the team's MCP server: seven controls on every request, a person's approval before any write, a SHA-256 hash-chained audit log. Its built-in audit repels 13 of 13 attacks. |
