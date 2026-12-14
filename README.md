@@ -1,6 +1,6 @@
 # Eya Ben Hassine
 
-Software engineer focused on security, based in Msaken, Tunisia. I build systems that check their
+Computer science graduate focused on security, based in Msaken, Tunisia. I build systems that check their
 own integrity: hybrid signatures, hash-chained logs, and actions that wait for a person's approval.
 
 Bachelor's in Computer Science (Horizon School of Digital Technologies, 2026), highest honours,
