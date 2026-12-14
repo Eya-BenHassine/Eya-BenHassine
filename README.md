@@ -19,6 +19,6 @@ ranked 1st of 53. Applying for a Master's in cyber security.
 
 ## Contact
 
-[benhassineeya97@gmail.com](mailto:benhassineeya97@gmail.com)
+[benhassineeya97@gmail.com](mailto:benhassineeya97@gmail.com) · [LinkedIn](https://www.linkedin.com/in/eya-ben-hassine-165678386)
 
 Arabic, English, French, Spanish, Italian.
