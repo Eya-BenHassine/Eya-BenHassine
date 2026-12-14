@@ -1,16 +1,24 @@
-## Hi there 👋
+# Eya Ben Hassine
 
-<!--
-**Eya-BenHassine/Eya-BenHassine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on security, based in Msaken, Tunisia. I build systems that check their
+own integrity: hybrid signatures, hash-chained logs, and actions that wait for a person's approval.
 
-Here are some ideas to get you started:
+Bachelor's in Computer Science (Horizon School of Digital Technologies, 2026), highest honours,
+ranked 1st of 53. Applying for a Master's in cyber security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [luminol](https://github.com/Eya-BenHassine/luminol) | A SIEM in Rust. Reads network captures offline, maps what it finds to MITRE ATT&CK, and keeps its evidence in a signed, hash-chained store. In progress. |
+| [hybridsig](https://github.com/Eya-BenHassine/hybridsig) | Hybrid signatures in TypeScript: ECDSA secp256k1 and ML-DSA-65 (FIPS 204). A signature only counts if both parts are valid. In progress. |
+| Sealbreak | A party game about what happens to signatures when quantum computers arrive. The classic seal is real ECDSA on a toy curve a phone can break; the double seal adds ML-DSA-65 and holds. 358 tests. Repository opening soon. |
+| [Cyberg MCP server](https://github.com/ndi-2026-khaliha-ala-claude/ndi-2026/tree/d684b2dffbe4fc7588aef5efff7b1f9dd0044c9f/backend/app) | Nuit de l'Info 2026, team of 10+. I built the team's MCP server: seven controls on every request, a person's approval before any write, a SHA-256 hash-chained audit log. Its built-in audit repels 13 of 13 attacks. |
+| [cloud-activity-risk-checker](https://github.com/Eya-BenHassine/cloud-activity-risk-checker) | Reads AWS CloudTrail logs and flags risky activity. Every rule maps to a MITRE ATT&CK technique. |
+| LuxSystem | Final-year internship at Carthagos Systems, graded 19/20: transaction signing isolated from the network, classical and post-quantum signatures, on a Raspberry Pi 5. The code is confidential. |
+
+## Contact
+
+[benhassineeya97@gmail.com](mailto:benhassineeya97@gmail.com)
+
+Arabic, English, French, Spanish, Italian.
